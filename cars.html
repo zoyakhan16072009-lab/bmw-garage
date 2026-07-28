@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>BMW Cars</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<div class="navbar">
+    <a href="index.html">Home</a>
+    <a href="cars.html">Cars</a>
+    <a href="login.html">Login</a>
+    <a href="register.html">Register</a>
+</div>
+<body>
+<h1>BMW Cars</h1>
+<input type="text" id="searchInput" placeholder="Search BMW Model">
+
+<div class="card" id="m4">
+    <h2>
+<a href="m4.html">BMW M4</a>
+</h2>
+    <img src="m4.jpg" alt="BMW M4">
+    <p>Engine: 3.0L Twin Turbo</p>
+    <p>Power: 503 HP</p>
+    <p>Price: ₹1.56 Cr</p>
+</div>
+
+<div class="card" id="x5">
+    <h2>
+<a href="x5.html">BMW X5</a>
+</h2>
+    <img src="X5.jpg" width="250">
+    <p>Engine: 3.0L Diesel</p>
+    <p>Power: 335 HP</p>
+    <p>Price: ₹97 Lakh</p>
+</div>
+
+<div class="card" id="m3">
+
+<h2>
+<a href="m3.html">BMW M3</a>
+</h2>
+
+<img src="m3.jpg" alt="BMW M3">
+
+<p>Engine: 3.0L Twin Turbo</p>
+<p>Power: 503 HP</p>
+<p>Price: ₹1.53 Cr</p>
+
+</div>
+<script>
+const searchInput = document.getElementById("searchInput");
+
+searchInput.addEventListener("keyup", function() {
+
+let value = searchInput.value.toLowerCase();
+
+let cards = document.querySelectorAll(".card");
+
+cards.forEach(card => {
+
+if(card.innerText.toLowerCase().includes(value)){
+card.style.display = "block";
+}
+else{
+card.style.display = "none";
+}
+
+});
+
+});
+</script>
+<footer>
+    <p>© 2026 BMW Garage</p>
+</footer>
+</body>
+
+</html>
